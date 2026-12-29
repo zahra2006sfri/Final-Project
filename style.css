@@ -1,0 +1,6 @@
+body { font-family: sans-serif; text-align: center; background: #f0f4f8; }
+table { margin: 20px auto; border-collapse: collapse; width: 60%; background: white; }
+th, td { border: 1px solid #ddd; padding: 10px; }
+th { background: #d1e7ff; }
+input, button { padding: 8px; margin: 5px; display: block; margin: 10px auto; width: 200px; }
+a { text-decoration: none; background: #007bff; color: white; padding: 8px 15px; border-radius: 5px; }
